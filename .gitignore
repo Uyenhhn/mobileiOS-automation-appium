@@ -1,0 +1,15 @@
+
+# Dependencies
+node_modules/
+
+# Env files
+.env
+
+# Logs
+logs/
+*.log
+
+# Reports
+allure-results/
+allure-report/
+report
